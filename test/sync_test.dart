@@ -67,8 +67,9 @@ void main() {
       final attempts = <String>[];
       SyncQueue worker() => SyncQueue(store, (v) async {
         attempts.add(v.shop);
-        if (v.shop == 'One' && attempts.length < 4)
+        if (v.shop == 'One' && attempts.length < 4) {
           throw const SocketException('down');
+        }
       }, now: () => now)..online = true;
       await worker().run();
       expect(attempts, ['One', 'Two']);
