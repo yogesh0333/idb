@@ -1,5 +1,7 @@
 # Fieldlog
 
+[Engineering evidence and source links](docs/engineering-evidence.md)
+
 A two-screen Flutter app for logging shop visits when signal comes and goes. Record the shop and outcome, add an optional note or shop-front photo, and see today's visits newest first.
 
 [Watch the offline save and automatic sync (16 seconds, MP4)](https://raw.githubusercontent.com/yogesh0333/idb/main/docs/fieldlog.mp4)
